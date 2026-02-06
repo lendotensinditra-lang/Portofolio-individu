@@ -1,0 +1,396 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Portofolio Radya Firdayanti</title>
+    
+    <!-- Tailwind CSS -->
+    <script src="https://cdn.tailwindcss.com"></script>
+    
+    <!-- Google Fonts -->
+    <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,400;0,600;0,700;1,400&family=Poppins:wght@300;400;500;600&display=swap" rel="stylesheet">
+    
+    <!-- Icons -->
+    <script src="https://unpkg.com/@phosphor-icons/web"></script>
+
+    <script>
+        tailwind.config = {
+            theme: {
+                extend: {
+                    colors: {
+                        cherry: {
+                            50: '#fff0f3',
+                            100: '#ffccd5',
+                            200: '#ffb3c1',
+                            300: '#ff8fa3',
+                            400: '#ff758f',
+                            500: '#ff4d6d',
+                            600: '#c9184a',
+                            700: '#a4133c',
+                            800: '#800f2f',
+                            900: '#590d22',
+                        }
+                    },
+                    fontFamily: {
+                        serif: ['"Playfair Display"', 'serif'],
+                        sans: ['"Poppins"', 'sans-serif'],
+                    }
+                }
+            }
+        }
+    </script>
+
+    <style>
+        html { scroll-behavior: smooth; }
+        body { background-color: #fff0f3; color: #590d22; }
+        .glass-card {
+            background: rgba(255, 255, 255, 0.7);
+            backdrop-filter: blur(10px);
+            border: 1px solid rgba(255, 255, 255, 0.5);
+        }
+        .nav-scrolled {
+            background: rgba(255, 255, 255, 0.9);
+            box-shadow: 0 4px 6px -1px rgba(0, 0, 0, 0.05);
+        }
+        .lyric-gradient {
+            background: linear-gradient(to bottom, transparent 50%, #fff0f3 100%);
+        }
+    </style>
+</head>
+<body class="font-sans antialiased selection:bg-cherry-200 selection:text-cherry-900">
+
+    <!-- Navbar -->
+    <nav id="navbar" class="fixed w-full z-50 transition-all duration-300 py-4">
+        <div class="container mx-auto px-6 flex justify-between items-center">
+            <a href="#" class="text-2xl font-serif font-bold text-cherry-600 tracking-wide flex items-center gap-2">
+                <i class="ph-fill ph-cherry text-cherry-500"></i> Radya<span class="text-cherry-400">.</span>
+            </a>
+            
+            <div class="hidden md:flex space-x-2 text-sm font-medium tracking-wide">
+                <a href="#home" class="px-4 py-2 rounded-full text-cherry-700 bg-white/50 border border-cherry-100 hover:bg-cherry-500 hover:text-white transition-all">Beranda</a>
+                <a href="#about" class="px-4 py-2 rounded-full text-cherry-700 bg-white/50 border border-cherry-100 hover:bg-cherry-500 hover:text-white transition-all">Tentang</a>
+                <a href="#skills" class="px-4 py-2 rounded-full text-cherry-700 bg-white/50 border border-cherry-100 hover:bg-cherry-500 hover:text-white transition-all">Keahlian</a>
+                <a href="#portfolio" class="px-4 py-2 rounded-full text-cherry-700 bg-white/50 border border-cherry-100 hover:bg-cherry-500 hover:text-white transition-all">Karya</a>
+                <a href="#achievements" class="px-4 py-2 rounded-full text-cherry-700 bg-white/50 border border-cherry-100 hover:bg-cherry-500 hover:text-white transition-all">Prestasi</a>
+                <a href="#contact" class="px-4 py-2 rounded-full text-cherry-700 bg-white/50 border border-cherry-100 hover:bg-cherry-500 hover:text-white transition-all">Kontak</a>
+            </div>
+
+            <button class="md:hidden text-cherry-800 text-2xl" onclick="toggleMobileMenu()">
+                <i class="ph ph-list"></i>
+            </button>
+        </div>
+        
+        <div id="mobile-menu" class="hidden absolute top-full left-0 w-full bg-white/95 flex-col items-center py-6 space-y-3 shadow-lg md:hidden">
+            <a href="#home" class="w-3/4 text-center py-2 bg-cherry-50 rounded-xl" onclick="toggleMobileMenu()">Beranda</a>
+            <a href="#about" class="w-3/4 text-center py-2 bg-cherry-50 rounded-xl" onclick="toggleMobileMenu()">Tentang</a>
+            <a href="#skills" class="w-3/4 text-center py-2 bg-cherry-50 rounded-xl" onclick="toggleMobileMenu()">Keahlian</a>
+            <a href="#portfolio" class="w-3/4 text-center py-2 bg-cherry-50 rounded-xl" onclick="toggleMobileMenu()">Karya</a>
+            <a href="#achievements" class="w-3/4 text-center py-2 bg-cherry-50 rounded-xl" onclick="toggleMobileMenu()">Prestasi</a>
+            <a href="#contact" class="w-3/4 text-center py-2 bg-cherry-50 rounded-xl" onclick="toggleMobileMenu()">Kontak</a>
+        </div>
+    </nav>
+
+    <!-- Hero Section -->
+    <section id="home" class="min-h-screen flex items-center pt-16 relative overflow-hidden">
+        <div class="container mx-auto px-6 grid md:grid-cols-2 gap-12 items-center relative z-10">
+            <div class="text-center md:text-left order-2 md:order-1">
+                <p class="text-cherry-500 font-semibold tracking-widest mb-2 uppercase text-sm">Portofolio</p>
+                <h1 class="text-5xl md:text-7xl font-serif font-bold text-cherry-900 leading-tight mb-4">Radya <br> Firdayanti</h1>
+                <p class="text-gray-600 mb-8 max-w-lg mx-auto md:mx-0 leading-relaxed italic">
+                    "Setiap kata memiliki makna yang dapat dirasa meski tak dapat diraba."
+                </p>
+                <a href="#portfolio" class="inline-flex items-center gap-2 px-8 py-4 bg-cherry-600 text-white rounded-full hover:bg-cherry-700 shadow-lg font-medium transition-transform hover:scale-105">
+                    Lihat Karya Saya 
+                </a>
+            </div>
+            <div class="order-1 md:order-2 flex justify-center">
+                <div class="relative w-64 h-64 md:w-80 md:h-80">
+                    <div class="absolute inset-0 bg-cherry-200 rounded-full transform rotate-6"></div>
+                    <img src="https://images.unsplash.com/photo-1455390582262-044cdead277a?auto=format&fit=crop&w=800" alt="Radya Firdayanti" class="relative w-full h-full object-cover rounded-full border-4 border-white shadow-2xl">
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- About Section -->
+    <section id="about" class="py-20 bg-white">
+        <div class="container mx-auto px-6">
+            <div class="text-center mb-16">
+                <h2 class="text-4xl font-serif font-bold text-cherry-900 mb-4">Tentang Saya</h2>
+                <div class="w-16 h-1 bg-cherry-500 mx-auto rounded-full"></div>
+            </div>
+            <div class="max-w-4xl mx-auto grid md:grid-cols-12 gap-12 items-start">
+                <div class="md:col-span-7 space-y-6">
+                    <p class="text-lg text-gray-700">
+                        Halo! Saya <strong class="text-cherry-600">Radya Firdayanti</strong>, lahir pada 26 Oktober 2007. Ketertarikan saya pada dunia sastra dimulai sejak SMP. Bagi saya, menulis adalah cara terbaik mengutarakan perasaan yang tak sempat diucapkan atau mungkin yang sengaja dipendam 
+                    </p>
+                    <p class="text-lg text-gray-700 italic">
+                        "Mimpi saya adalah menerbitkan buku sendiri dan terus mencipta lagu"
+                    </p>
+                    <div class="grid grid-cols-2 gap-4 mt-8">
+                        <div class="glass-card p-4 rounded-xl text-center"><i class="ph ph-pen-nib text-3xl text-cherry-500 mb-2"></i><h4 class="font-bold">Menulis</h4></div>
+                        <div class="glass-card p-4 rounded-xl text-center"><i class="ph ph-music-note text-3xl text-cherry-500 mb-2"></i><h4 class="font-bold">Musik</h4></div>
+                    </div>
+                </div>
+                <div class="md:col-span-5 bg-cherry-50 p-8 rounded-2xl border border-cherry-100">
+                    <h3 class="text-xl font-serif font-bold text-cherry-800 mb-6 flex items-center gap-2"><i class="ph ph-graduation-cap"></i> Pendidikan</h3>
+                    <div class="space-y-6 border-l-2 border-cherry-300 ml-3 pl-6">
+                        <div class="relative"><div class="absolute -left-[31px] bg-cherry-500 w-4 h-4 rounded-full border-4 border-white"></div><h4 class="font-bold">SMAN 1 Subang</h4></div>
+                        <div class="relative"><div class="absolute -left-[31px] bg-cherry-300 w-4 h-4 rounded-full border-4 border-white"></div><h4 class="font-bold">SMPN 1 Jalancagak</h4></div>
+                        <div class="relative"><div class="absolute -left-[31px] bg-cherry-200 w-4 h-4 rounded-full border-4 border-white"></div><h4 class="font-bold">SDN Giri Mekar</h4></div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Keahlian Section -->
+    <section id="skills" class="py-20 bg-cherry-50">
+        <div class="container mx-auto px-6">
+            <h2 class="text-4xl font-serif font-bold text-cherry-900 text-center mb-16">Keahlian</h2>
+            <div class="grid md:grid-cols-2 gap-12">
+                <div class="bg-white p-8 rounded-2xl shadow-sm">
+                    <h3 class="text-xl font-bold mb-6 text-cherry-800 border-b pb-2">Keahlian Utama</h3>
+                    <div class="space-y-4">
+                        <div>
+                            <div class="flex justify-between mb-1"><span class="font-medium">Puisi & Prosa</span><span class="text-cherry-500">90%</span></div>
+                            <div class="w-full bg-gray-200 h-2 rounded-full"><div class="bg-cherry-500 h-2 rounded-full" style="width: 90%"></div></div>
+                        </div>
+                        <div>
+                            <div class="flex justify-between mb-1"><span class="font-medium">Penulisan Lagu (Songwriting)</span><span class="text-cherry-500">85%</span></div>
+                            <div class="w-full bg-gray-200 h-2 rounded-full"><div class="bg-cherry-500 h-2 rounded-full" style="width: 85%"></div></div>
+                        </div>
+                    </div>
+                </div>
+                <div class="bg-white p-8 rounded-2xl shadow-sm flex flex-col justify-center">
+                    <h3 class="text-xl font-bold mb-6 text-cherry-800 border-b pb-2">Karakter Kreatif</h3>
+                    <div class="grid grid-cols-2 gap-4">
+                        <div class="flex items-center gap-2"><i class="ph ph-heart-break text-cherry-500"></i> Melankolis</div>
+                        <div class="flex items-center gap-2"><i class="ph ph-eye text-cherry-500"></i> Imajinatif</div>
+                        <div class="flex items-center gap-2"><i class="ph ph-sparkle text-cherry-500"></i> Orisinalitas</div>
+                        <div class="flex items-center gap-2"><i class="ph ph-pen-nib text-cherry-500"></i> Puitis</div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Karya Section -->
+    <section id="portfolio" class="py-20 bg-white">
+        <div class="container mx-auto px-6">
+            <h2 class="text-4xl font-serif font-bold text-cherry-900 text-center mb-16">Karya Pilihan</h2>
+            
+            <div class="max-w-4xl mx-auto space-y-12">
+                
+                <!-- Puisi: Darah yang Mengering -->
+                <div class="bg-white rounded-3xl p-8 md:p-12 border border-cherry-100 shadow-sm relative overflow-hidden group hover:border-cherry-300 transition-colors">
+                    <div class="flex items-center gap-4 mb-8">
+                        <div class="w-16 h-16 bg-cherry-900 rounded-2xl flex items-center justify-center text-white text-3xl shadow-lg">
+                            <i class="ph ph-pen-nib"></i>
+                        </div>
+                        <div>
+                            <p class="text-sm text-cherry-600 font-bold uppercase tracking-widest">Puisi & Prosa</p>
+                            <h3 class="text-2xl md:text-3xl font-serif font-bold text-cherry-900">Darah yang Mengering</h3>
+                        </div>
+                    </div>
+
+                    <div id="poem-container" class="relative max-h-48 overflow-hidden transition-all duration-700 ease-in-out">
+                        <div class="space-y-4 text-gray-700 leading-relaxed font-medium md:text-lg">
+                            <p>Darah, darah, tangis<br>Fitnah kejam serta tragis<br>Teriak sana teriak sini bercerita kami sadis<br>Dor di rumah dor di sekolah</p>
+                            <p>Aku berlari berharap selamat<br>Namun perlu hidup seperti orang sekarat<br>Ku lihat langit biru sebelum direnggut<br>Ku tatap tanah seraya berkata<br>"Tunggu kedatanganku"</p>
+                            <p>Daksa tanpa nyawa dimana mana<br>Ada pula yang bernyawa meronta ronta<br>Akankah tubuh ini ingat cara mencerna?<br>Kapan bala bantuan kan tiba?</p>
+                            <p>Langit sedu mengirim pesan pada burung<br>Bermain teka teki nyawa, yang mana ia bawa<br>Mungkinkah suara nyaring kematian?<br>Ataukah bantuan yang diharapkan?</p>
+                            <p>Aku menggali kepingan yang berserakan<br>Ku tarik tangan ringkih yang gemetaran<br>Ketakutan membantai negeri ini<br>Jeritan memenuhi tanah kelahiran</p>
+                            <p>Pedih yang menjalar sekujur tubuh<br>Kala senyum dan keutuhan runtuh<br>Yang apatis kian bengis<br>Yang memohon tidak digubris</p>
+                            <p>Kami kewalahan, ia kian liar<br>Membancang kami untuk dikoyak<br>Media menggonggong racikan tipuan<br>Kalian manusia, kan?</p>
+                            <p>Aku dan tanah ini adalah satu<br>Aku dan negeri ini tak akan tertelan waktu<br>Aku dan perlawanan bagai batu<br>Dunia perlu tahu, bahwa kami masih melawan</p>
+                            <p>Negara adidaya semena mena<br>Tiga bungkam, tupoksi tak dijalankan<br>Dicap bengis padahal tengah menangis<br>Tuhan, bantu kami bertahan</p>
+                        </div>
+                        <div id="poem-fade" class="absolute bottom-0 left-0 w-full h-24 lyric-gradient pointer-events-none"></div>
+                    </div>
+
+                    <div class="mt-8 text-center">
+                        <button onclick="toggleExpand('poem')" id="poem-toggle" class="inline-flex items-center gap-2 px-6 py-2 bg-cherry-900 text-white rounded-full font-bold hover:bg-black transition-all shadow-sm">
+                            <span>Lihat Selengkapnya</span> <i class="ph ph-caret-down"></i>
+                        </button>
+                    </div>
+                </div>
+
+                <!-- Original Song Lyric Card -->
+                <div class="bg-cherry-50 rounded-3xl p-8 md:p-12 border border-cherry-100 shadow-sm relative overflow-hidden">
+                    <div class="flex items-center gap-4 mb-8">
+                        <div class="w-16 h-16 bg-cherry-500 rounded-2xl flex items-center justify-center text-white text-3xl shadow-lg">
+                            <i class="ph ph-music-note"></i>
+                        </div>
+                        <div>
+                            <p class="text-sm text-cherry-500 font-bold uppercase tracking-widest">Original Song</p>
+                            <h3 class="text-2xl md:text-3xl font-serif font-bold text-cherry-900">Forgotten or Unknown</h3>
+                        </div>
+                    </div>
+
+                    <div id="lyrics-container" class="relative max-h-48 overflow-hidden transition-all duration-700 ease-in-out">
+                        <div class="space-y-4 text-gray-700 leading-relaxed font-medium md:text-lg italic">
+                            <p>It seems I need to learn again<br>Learn to know you more deeply<br>Because maybe all this time I've been lacking<br>Lacking in knowing you</p>
+                            <p>Or maybe, I never knew you at all<br>Maybe the version of you I knew was fake<br>Maybe everything was fake<br>I hate to say this</p>
+                            <p>But could it be that your love was fake too<br>The smile you showed me<br>It seems like it was a smile you practiced</p>
+                            <p>To make it look like a sincere smile<br>Even though in your heart, you hated smiling at me</p>
+                            <p>It seems I need to learn again<br>Learn to know you<br>Learn about you</p>
+                            <p>Maybe the version of you I knew was fake<br>Maybe everything was fake<br>I hate to say this</p>
+                            <p>But could it be that your love was fake too<br>The smile you showed me<br>It seems like it was a smile you practiced</p>
+							<p>It seems I need to learn again<br>Learn to know you more deeply<br>Because maybe all this time I've been lacking<br>Lacking in knowing you</p>
+                            <p>Or maybe, I never knew you at all<br>Maybe the version of you I knew was fake<br>Maybe everything was fake</p>
+							
+							
+							
+                        </div>
+                        <div id="lyrics-fade" class="absolute bottom-0 left-0 w-full h-24 lyric-gradient pointer-events-none"></div>
+                    </div>
+
+                    <div class="mt-8 text-center">
+                        <button onclick="toggleExpand('lyrics')" id="lyrics-toggle" class="inline-flex items-center gap-2 px-6 py-2 bg-white text-cherry-600 border-2 border-cherry-200 rounded-full font-bold hover:bg-cherry-500 hover:text-white transition-all shadow-sm">
+                            <span>Lihat Selengkapnya</span> <i class="ph ph-caret-down"></i>
+                        </button>
+                    </div>
+                </div>
+
+            </div>
+        </div>
+    </section>
+
+    <!-- Achievements Section -->
+    <section id="achievements" class="py-20 bg-cherry-900 text-white">
+        <div class="container mx-auto px-6">
+            <h2 class="text-4xl font-serif font-bold text-center mb-16">Prestasi & Pencapaian</h2>
+            <div class="grid md:grid-cols-2 lg:grid-cols-3 gap-8">
+                <!-- Songwriting Achievement -->
+                <div class="p-6 bg-white/10 rounded-2xl border-2 border-cherry-400 hover:bg-white/20 transition-all transform hover:-translate-y-1">
+                    <div class="flex items-center gap-3 mb-4">
+                        <div class="w-10 h-10 bg-cherry-400 rounded-full flex items-center justify-center text-cherry-900"><i class="ph-bold ph-music-notes"></i></div>
+                        <span class="text-cherry-300 text-xs font-bold uppercase">Musik</span>
+                    </div>
+                    <h3 class="text-xl font-bold mb-2">Pencipta Lagu Orisinal</h3>
+                    <p class="text-sm opacity-80 leading-relaxed">Berhasil menciptakan karya musik "Forgotten or Unknown", menggabungkan lirik puitis dengan melodi orisinal.</p>
+                </div>
+
+                <div class="p-6 bg-white/10 rounded-2xl border border-white/20 hover:bg-white/20 transition-all">
+                    <div class="flex items-center gap-3 mb-4">
+                        <div class="w-10 h-10 bg-cherry-600 rounded-full flex items-center justify-center"><i class="ph-bold ph-star"></i></div>
+                        <span class="text-cherry-300 text-xs font-bold uppercase">SMA (2025)</span>
+                    </div>
+                    <h3 class="text-xl font-bold mb-2">Juara 1 Lomba Puisi</h3>
+                    <p class="text-sm opacity-70 italic mb-2">SMAN 1 Subang</p>
+                    <p class="text-sm opacity-80">Pencapaian tertinggi dalam seni deklamasi di jenjang menengah atas.</p>
+                </div>
+
+                <div class="p-6 bg-white/10 rounded-2xl border border-white/20 hover:bg-white/20 transition-all">
+                    <div class="flex items-center gap-3 mb-4">
+                        <div class="w-10 h-10 bg-cherry-600 rounded-full flex items-center justify-center"><i class="ph-bold ph-medal"></i></div>
+                        <span class="text-cherry-300 text-xs font-bold uppercase">SMP (2023)</span>
+                    </div>
+                    <h3 class="text-xl font-bold mb-2">Juara 1 Lomba Puisi</h3>
+                    <p class="text-sm opacity-70 italic mb-2">SMPN 1 Jalancagak</p>
+                    <p class="text-sm opacity-80">Prestasi membanggakan yang menjadi awal perjalanan serius di dunia sastra.</p>
+                </div>
+
+                <div class="p-6 bg-white/10 rounded-2xl border border-white/20 hover:bg-white/20 transition-all">
+                    <div class="flex items-center gap-3 mb-4">
+                        <div class="w-10 h-10 bg-cherry-500 rounded-full flex items-center justify-center"><i class="ph-bold ph-trophy"></i></div>
+                        <span class="text-cherry-300 text-xs font-bold uppercase">Kabupaten (2023)</span>
+                    </div>
+                    <h3 class="text-xl font-bold mb-2">Juara 3 Menulis Carpon</h3>
+                    <p class="text-sm opacity-70 italic mb-2">Tingkat Kabupaten Subang</p>
+                    <p class="text-sm opacity-80">Kompetisi menulis cerita pendek berbahasa Sunda tingkat daerah.</p>
+                </div>
+
+                <div class="p-6 bg-white/10 rounded-2xl border border-white/20 hover:bg-white/20 transition-all">
+                    <div class="flex items-center gap-3 mb-4">
+                        <div class="w-10 h-10 bg-cherry-700 rounded-full flex items-center justify-center"><i class="ph-bold ph-award"></i></div>
+                        <span class="text-cherry-300 text-xs font-bold uppercase">Kabupaten (2022)</span>
+                    </div>
+                    <h3 class="text-xl font-bold mb-2">Harapan 3 Carpon</h3>
+                    <p class="text-sm opacity-70 italic mb-2">Tingkat Kabupaten Subang</p>
+                    <p class="text-sm opacity-80">Pengalaman berharga mengasah teknik menulis prosa di panggung kabupaten.</p>
+                </div>
+
+                <div class="p-6 bg-white/10 rounded-2xl border border-white/20 hover:bg-white/20 transition-all">
+                    <div class="flex items-center gap-3 mb-4">
+                        <div class="w-10 h-10 bg-white/20 rounded-full flex items-center justify-center"><i class="ph-bold ph-book-open"></i></div>
+                        <span class="text-cherry-300 text-xs font-bold uppercase">Literasi (2022)</span>
+                    </div>
+                    <h3 class="text-xl font-bold mb-2">One Day One Page</h3>
+                    <p class="text-sm opacity-80">Program disiplin menulis setiap hari secara konsisten selama satu bulan penuh.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Contact Section -->
+    <section id="contact" class="py-20 bg-white text-center">
+        <div class="container mx-auto px-6 max-w-4xl">
+            <h2 class="text-4xl font-serif font-bold text-cherry-900 mb-12">Mari Terhubung</h2>
+            <div class="grid md:grid-cols-3 gap-8">
+                <div class="flex flex-col items-center p-8 bg-cherry-50 rounded-2xl hover:shadow-md transition group">
+                    <i class="ph ph-envelope text-4xl text-cherry-500 mb-4 group-hover:scale-110 transition"></i>
+                    <p class="text-xs text-gray-400 uppercase font-bold tracking-wider mb-1">Email</p>
+                    <p class="font-medium text-sm text-cherry-900">radyafirdayanti@gmail.com</p>
+                </div>
+                <div class="flex flex-col items-center p-8 bg-cherry-50 rounded-2xl hover:shadow-md transition group">
+                    <i class="ph ph-whatsapp-logo text-4xl text-cherry-500 mb-4 group-hover:scale-110 transition"></i>
+                    <p class="text-xs text-gray-400 uppercase font-bold tracking-wider mb-1">WhatsApp</p>
+                    <p class="font-medium text-cherry-900">+62 85863461549</p>
+                </div>
+                <div class="flex flex-col items-center p-8 bg-cherry-50 rounded-2xl hover:shadow-md transition group">
+                    <i class="ph ph-instagram-logo text-4xl text-cherry-500 mb-4 group-hover:scale-110 transition"></i>
+                    <p class="text-xs text-gray-400 uppercase font-bold tracking-wider mb-1">Instagram</p>
+                    <p class="font-medium text-cherry-900">@radtist_</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="bg-cherry-900 text-white py-12 text-center border-t border-cherry-800">
+        <div class="container mx-auto px-6">
+            <p class="text-xl font-serif italic text-cherry-200 mb-6">"Setiap guratan pena di sini memiliki makna."</p>
+            <div class="border-t border-cherry-800 pt-8 opacity-60 text-sm">
+                <p>&copy; 2026 Radya Firdayanti. Dibuat dengan dedikasi dan rasa, serta dilindungi hak cipta.</p>
+            </div>
+        </div>
+    </footer>
+
+    <script>
+        function toggleMobileMenu() {
+            const menu = document.getElementById('mobile-menu');
+            menu.classList.toggle('hidden');
+            menu.classList.toggle('flex');
+        }
+
+        function toggleExpand(type) {
+            const container = document.getElementById(`${type}-container`);
+            const fade = document.getElementById(`${type}-fade`);
+            const btn = document.getElementById(`${type}-toggle`);
+            const btnText = btn.querySelector('span');
+            const btnIcon = btn.querySelector('i');
+
+            if (container.style.maxHeight === 'none' || container.style.maxHeight === '3000px') {
+                container.style.maxHeight = '12rem'; 
+                fade.classList.remove('hidden');
+                btnText.textContent = 'Lihat Selengkapnya';
+                btnIcon.className = 'ph ph-caret-down';
+            } else {
+                container.style.maxHeight = '3000px'; 
+                fade.classList.add('hidden');
+                btnText.textContent = 'Tutup';
+                btnIcon.className = 'ph ph-caret-up';
+            }
+        }
+
+        window.addEventListener('scroll', () => {
+            const navbar = document.getElementById('navbar');
+            if (window.scrollY > 50) navbar.classList.add('nav-scrolled');
+            else navbar.classList.remove('nav-scrolled');
+        });
+    </script>
+</body>
+</html>
